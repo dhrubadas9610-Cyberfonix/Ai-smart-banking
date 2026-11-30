@@ -1,0 +1,12 @@
+Time,Type,Category,Amount,Status
+2026-11-24 09:53,Deposit,Initial Deposit,50000.0,Safe
+2026-11-24 10:23,Transfer,To Dhruv,250.0,Safe
+2026-11-24 10:23,Withdraw,Piggy Bank Auto-Save,50.0,Safe
+2026-11-24 10:24,Withdraw,Bills,299.0,Safe
+2026-11-24 10:24,Withdraw,Piggy Bank Auto-Save,1.0,Safe
+2026-11-24 10:24,Withdraw,Bills,1250.0,Safe
+2026-11-24 10:24,Withdraw,Piggy Bank Auto-Save,50.0,Safe
+2026-11-24 10:24,Withdraw,Bills,799.0,Safe
+2026-11-24 10:24,Withdraw,Piggy Bank Auto-Save,1.0,Safe
+2026-11-24 10:24,Withdraw,Bills,1250.0,Safe
+2026-11-24 10:24,Withdraw,Piggy Bank Auto-Save,50.0,Safe

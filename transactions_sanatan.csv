@@ -1,0 +1,5 @@
+Time,Type,Category,Amount,Status
+2026-11-23 09:37,Deposit,Initial Deposit,50000.0,Safe
+2026-11-23 09:38,Deposit,Salary,100000.0,Safe
+2026-11-23 09:41,Withdraw,Salary,140000.0,High Value Alert
+2026-11-23 11:43,Deposit,From tillu singh,6969.0,Safe

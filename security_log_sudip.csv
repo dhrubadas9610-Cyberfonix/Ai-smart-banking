@@ -1,0 +1,6 @@
+Time,Event,Details,Hash
+2026-11-24 10:00:22,Face Login,Match score: 0.48 | pc-1 (192.168.10.4),
+2026-11-24 12:00:40,Face Login,Auto-matched score: 0.32 | LAB3-PC1 (169.254.145.74),
+2026-11-24 12:00:40,Network/Time Shield Alert,New Network/Device: LAB3-PC1 (169.254.145.74) (Expected: pc-1 (192.168.10.4)),
+2026-11-27 20:26:43,Face Login,Verified score: 0.45 | DESKTOP-LUTEI6M (10.216.6.38),b9fc48adb8d71f1d
+2026-11-27 20:26:44,Network/Time Shield Alert,New Network/Device: DESKTOP-LUTEI6M (10.216.6.38) (Expected: pc-1 (192.168.10.4)),c7ce9d76c0ca0fbe

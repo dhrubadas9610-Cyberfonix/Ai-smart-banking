@@ -1,0 +1,28 @@
+Time,Event,Details
+2026-11-24 09:53:18,Account Created,"Initial Deposit INR 50,000.00 | pc-1 (192.168.10.4)"
+2026-11-24 09:53:30,Face Login,Match score: 0.88 | pc-1 (192.168.10.4)
+2026-11-24 10:17:18,Face Login,Match score: 0.31 | LAB3-PC1 (169.254.145.74)
+2026-11-24 10:17:18,Network/Time Shield Alert,New Network/Device: LAB3-PC1 (169.254.145.74) (Expected: pc-1 (192.168.10.4))
+2026-11-24 10:23:51,Money Transfer,Sent INR 250.00 to Dhruv
+2026-11-24 10:24:07,Transaction,Withdraw INR 299.00 (Bills)
+2026-11-24 10:24:10,Transaction,"Withdraw INR 1,250.00 (Bills)"
+2026-11-24 10:24:12,Transaction,Withdraw INR 799.00 (Bills)
+2026-11-24 10:24:14,Transaction,"Withdraw INR 1,250.00 (Bills)"
+2026-11-24 11:36:08,PIN Login,Logged in via PIN | LAB3-PC1 (169.254.145.74)
+2026-11-24 11:36:08,Network/Time Shield Alert,New Network/Device: LAB3-PC1 (169.254.145.74) (Expected: pc-1 (192.168.10.4))
+2026-11-24 11:36:33,Face Sample Added,Added extra face photo (glasses/lighting)
+2026-11-24 11:36:34,Face Sample Added,Added extra face photo (glasses/lighting)
+2026-11-24 11:36:36,Face Sample Added,Added extra face photo (glasses/lighting)
+2026-11-24 11:36:37,Face Sample Added,Added extra face photo (glasses/lighting)
+2026-11-24 11:36:37,Face Sample Added,Added extra face photo (glasses/lighting)
+2026-11-24 11:36:38,Face Sample Added,Added extra face photo (glasses/lighting)
+2026-11-24 11:36:38,Face Sample Added,Added extra face photo (glasses/lighting)
+2026-11-24 11:36:44,Face Sample Added,Added extra face photo (glasses/lighting)
+2026-11-24 11:36:45,Face Sample Added,Added extra face photo (glasses/lighting)
+2026-11-24 11:36:46,Face Sample Added,Added extra face photo (glasses/lighting)
+2026-11-24 11:54:29,Face Login,Auto-matched score: 0.63 | LAB3-PC1 (169.254.145.74)
+2026-11-24 11:54:29,Network/Time Shield Alert,New Network/Device: LAB3-PC1 (169.254.145.74) (Expected: pc-1 (192.168.10.4))
+2026-11-24 12:00:31,Face Login,Auto-matched score: 0.32 | LAB3-PC1 (169.254.145.74)
+2026-11-24 12:00:33,Network/Time Shield Alert,New Network/Device: LAB3-PC1 (169.254.145.74) (Expected: pc-1 (192.168.10.4))
+2026-11-24 12:24:36,Face Login,Verified score: 0.50 | LAB3-PC1 (169.254.145.74)
+2026-11-24 12:24:36,Network/Time Shield Alert,New Network/Device: LAB3-PC1 (169.254.145.74) (Expected: pc-1 (192.168.10.4))

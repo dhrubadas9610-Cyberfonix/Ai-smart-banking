@@ -1,0 +1,5 @@
+Time,Event,Details
+2026-11-24 09:50:10,Face Login,Match score: 0.33 | pc-1 (192.168.10.4)
+2026-11-24 10:03:51,Face Login,Match score: 0.40 | pc-1 (192.168.10.4)
+2026-11-24 10:16:34,Face Login,Match score: 0.33 | LAB3-PC1 (169.254.145.74)
+2026-11-24 10:16:34,Network/Time Shield Alert,New Network/Device: LAB3-PC1 (169.254.145.74) (Expected: pc-1 (192.168.10.4))

@@ -1,0 +1,10 @@
+Time,Type,Category,Amount,Status
+2026-11-20 10:00,Deposit,Salary,50000.0,Safe
+2026-11-21 19:49,Withdraw,Investment,1201.0,Safe
+2026-11-21 20:01,Withdraw,Salary,30000.0,High Value Alert
+2026-11-21 20:03,Withdraw,Salary,1000.0,Safe
+2026-11-21 20:05,Deposit,Salary,50000.0,Safe
+2026-11-21 21:01,Withdraw,Salary,50000.0,High Value Alert
+2026-11-21 22:40,Deposit,Salary,50000.0,Safe
+2026-11-22 15:29,Deposit,Salary,1000000.0,Safe
+2026-11-22 15:30,Withdraw,Salary,1062000.0,High Value Alert

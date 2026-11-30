@@ -1,0 +1,7 @@
+Time,Type,Category,Amount,Status
+2026-11-22 22:34,Deposit,Initial Deposit,50000.0,Safe
+2026-11-22 22:44,Deposit,Salary,40000.0,Safe
+2026-11-22 22:44,Withdraw,Salary,90000.0,High Value Alert
+2026-11-24 02:29,Deposit,From Dhruv,1.0,Safe
+2026-11-24 12:36,Deposit,From Dhruv,250.0,Safe
+2026-11-24 12:36,Deposit,From Dhruv,1.0,Safe

@@ -1,0 +1,251 @@
+Time,Event,Details,Hash
+2026-11-24 01:49:30,PANIC GHOST MODE TRIGGERED,Decoy account opened! | DESKTOP-LUTEI6M (10.216.6.38),
+2026-11-24 01:50:12,PIN Login,Logged in via PIN | DESKTOP-LUTEI6M (10.216.6.38),
+2026-11-24 01:50:12,Network/Time Shield Alert,Odd-Hour Access at 01:50,
+2026-11-24 01:51:01,Trusted Network Updated,DESKTOP-LUTEI6M (10.216.6.38),
+2026-11-24 02:03:20,PIN Login,Logged in via PIN | DESKTOP-LUTEI6M (10.216.6.38),
+2026-11-24 02:03:20,Network/Time Shield Alert,Odd-Hour Access at 02:03,
+2026-11-24 02:06:26,Failed PIN Attempt,Wrong PIN entered | DESKTOP-LUTEI6M (10.216.6.38),
+2026-11-24 02:06:33,Failed PIN Attempt,Wrong PIN entered | DESKTOP-LUTEI6M (10.216.6.38),
+2026-11-24 02:06:35,Failed PIN Attempt,Wrong PIN entered | DESKTOP-LUTEI6M (10.216.6.38),
+2026-11-24 02:06:42,PIN Login,Logged in via PIN | DESKTOP-LUTEI6M (10.216.6.38),
+2026-11-24 02:06:42,Network/Time Shield Alert,Odd-Hour Access at 02:06,
+2026-11-24 02:14:40,PIN Login,Logged in via PIN | DESKTOP-LUTEI6M (10.216.6.38),
+2026-11-24 02:14:41,Network/Time Shield Alert,Odd-Hour Access at 02:14,
+2026-11-24 02:15:12,Face Recalibrated,Updated reference face photo,
+2026-11-24 02:15:19,Face Recalibrated,Updated reference face photo,
+2026-11-24 02:15:53,Face Login,Match score: 0.79 | DESKTOP-LUTEI6M (10.216.6.38),
+2026-11-24 02:15:53,Network/Time Shield Alert,Odd-Hour Access at 02:15,
+2026-11-24 02:22:33,PIN Login,Logged in via PIN | DESKTOP-LUTEI6M (10.216.6.38),
+2026-11-24 02:22:33,Network/Time Shield Alert,Odd-Hour Access at 02:22,
+2026-11-24 02:23:22,Face Recalibrated,Updated reference face photo,
+2026-11-24 02:23:46,Face Login,Match score: 0.74 | DESKTOP-LUTEI6M (10.216.6.38),
+2026-11-24 02:23:46,Network/Time Shield Alert,Odd-Hour Access at 02:23,
+2026-11-24 02:23:59,Face Login,Match score: 0.58 | DESKTOP-LUTEI6M (10.216.6.38),
+2026-11-24 02:23:59,Network/Time Shield Alert,Odd-Hour Access at 02:23,
+2026-11-24 02:26:06,Face Login,Match score: 0.36 | DESKTOP-LUTEI6M (10.216.6.38),
+2026-11-24 02:26:06,Network/Time Shield Alert,Odd-Hour Access at 02:26,
+2026-11-24 02:27:47,Face Login,Match score: 0.29 | DESKTOP-LUTEI6M (10.216.6.38),
+2026-11-24 02:27:47,Network/Time Shield Alert,Odd-Hour Access at 02:27,
+2026-11-24 02:28:34,Money Transfer,Sent INR 25.00 to tillu singh,
+2026-11-24 02:28:55,Money Transfer,Sent INR 25.00 to tillu singh,
+2026-11-24 02:29:01,Money Transfer,Sent INR 1.00 to subhasree das,
+2026-11-24 02:30:09,High Value Alert,"Withdraw INR 25,000.00 (Salary)",
+2026-11-24 02:33:38,Face Login,Match score: 0.44 | DESKTOP-LUTEI6M (10.216.6.38),
+2026-11-24 02:33:38,Network/Time Shield Alert,Odd-Hour Access at 02:33,
+2026-11-24 10:15:13,PIN Login,Logged in via PIN | LAB3-PC1 (169.254.145.74),
+2026-11-24 10:15:13,Network/Time Shield Alert,New Network/Device: LAB3-PC1 (169.254.145.74) (Expected: DESKTOP-LUTEI6M (10.216.6.38)),
+2026-11-24 10:15:54,Face Recalibrated,Updated reference face photo,
+2026-11-24 10:16:14,Face Login,Match score: 0.78 | LAB3-PC1 (169.254.145.74),
+2026-11-24 10:16:14,Network/Time Shield Alert,New Network/Device: LAB3-PC1 (169.254.145.74) (Expected: DESKTOP-LUTEI6M (10.216.6.38)),
+2026-11-24 10:16:48,Face Login,Match score: 0.33 | LAB3-PC1 (169.254.145.74),
+2026-11-24 10:16:48,Network/Time Shield Alert,New Network/Device: LAB3-PC1 (169.254.145.74) (Expected: DESKTOP-LUTEI6M (10.216.6.38)),
+2026-11-24 10:16:59,Face Login,Match score: 0.37 | LAB3-PC1 (169.254.145.74),
+2026-11-24 10:16:59,Network/Time Shield Alert,New Network/Device: LAB3-PC1 (169.254.145.74) (Expected: DESKTOP-LUTEI6M (10.216.6.38)),
+2026-11-24 10:30:05,Face Login,Match score: 0.53 | LAB3-PC1 (169.254.145.74),
+2026-11-24 10:30:05,Network/Time Shield Alert,New Network/Device: LAB3-PC1 (169.254.145.74) (Expected: DESKTOP-LUTEI6M (10.216.6.38)),
+2026-11-24 10:31:07,Face Login,Match score: 0.46 | LAB3-PC1 (169.254.145.74),
+2026-11-24 10:31:07,Network/Time Shield Alert,New Network/Device: LAB3-PC1 (169.254.145.74) (Expected: DESKTOP-LUTEI6M (10.216.6.38)),
+2026-11-24 10:39:25,Transaction,"Withdraw INR 24,000.00 (Salary)",
+2026-11-24 10:39:33,Transaction,Withdraw INR 799.00 (Bills),
+2026-11-24 10:39:43,Piggy Bank Redeemed,Transferred INR 250.00 to main balance,
+2026-11-24 10:46:16,Face Login,Match score: 0.31 | LAB3-PC1 (169.254.145.74),
+2026-11-24 10:46:16,Network/Time Shield Alert,New Network/Device: LAB3-PC1 (169.254.145.74) (Expected: DESKTOP-LUTEI6M (10.216.6.38)),
+2026-11-24 10:48:53,Face Login,Match score: 0.43 | LAB3-PC1 (169.254.145.74),
+2026-11-24 10:48:53,Network/Time Shield Alert,New Network/Device: LAB3-PC1 (169.254.145.74) (Expected: DESKTOP-LUTEI6M (10.216.6.38)),
+2026-11-24 10:49:07,Face Login,Match score: 0.29 | LAB3-PC1 (169.254.145.74),
+2026-11-24 10:49:07,Network/Time Shield Alert,New Network/Device: LAB3-PC1 (169.254.145.74) (Expected: DESKTOP-LUTEI6M (10.216.6.38)),
+2026-11-24 11:02:55,Face Login,Match score: 0.34 | LAB3-PC1 (169.254.145.74),
+2026-11-24 11:02:55,Network/Time Shield Alert,New Network/Device: LAB3-PC1 (169.254.145.74) (Expected: DESKTOP-LUTEI6M (10.216.6.38)),
+2026-11-24 11:21:10,Face Login,Auto-matched score: 0.42 | LAB3-PC1 (169.254.145.74),
+2026-11-24 11:21:10,Network/Time Shield Alert,New Network/Device: LAB3-PC1 (169.254.145.74) (Expected: DESKTOP-LUTEI6M (10.216.6.38)),
+2026-11-24 11:29:47,PIN Login,Logged in via PIN | LAB3-PC1 (169.254.145.74),
+2026-11-24 11:29:47,Network/Time Shield Alert,New Network/Device: LAB3-PC1 (169.254.145.74) (Expected: DESKTOP-LUTEI6M (10.216.6.38)),
+2026-11-24 11:37:16,Face Login,Auto-matched score: 0.36 | LAB3-PC1 (169.254.145.74),
+2026-11-24 11:37:16,Network/Time Shield Alert,New Network/Device: LAB3-PC1 (169.254.145.74) (Expected: DESKTOP-LUTEI6M (10.216.6.38)),
+2026-11-24 11:38:05,Face Sample Added,Added extra face photo (glasses/lighting),
+2026-11-24 11:38:06,Face Sample Added,Added extra face photo (glasses/lighting),
+2026-11-24 11:38:52,Face Login,Auto-matched score: 0.41 | LAB3-PC1 (169.254.145.74),
+2026-11-24 11:38:52,Network/Time Shield Alert,New Network/Device: LAB3-PC1 (169.254.145.74) (Expected: DESKTOP-LUTEI6M (10.216.6.38)),
+2026-11-24 11:39:14,Face Login,Auto-matched score: 0.32 | LAB3-PC1 (169.254.145.74),
+2026-11-24 11:39:14,Network/Time Shield Alert,New Network/Device: LAB3-PC1 (169.254.145.74) (Expected: DESKTOP-LUTEI6M (10.216.6.38)),
+2026-11-24 11:59:56,Face Login,Auto-matched score: 0.48 | LAB3-PC1 (169.254.145.74),
+2026-11-24 11:59:56,Network/Time Shield Alert,New Network/Device: LAB3-PC1 (169.254.145.74) (Expected: DESKTOP-LUTEI6M (10.216.6.38)),
+2026-11-24 12:00:06,Face Login,Auto-matched score: 0.32 | LAB3-PC1 (169.254.145.74),
+2026-11-24 12:00:06,Network/Time Shield Alert,New Network/Device: LAB3-PC1 (169.254.145.74) (Expected: DESKTOP-LUTEI6M (10.216.6.38)),
+2026-11-24 12:17:59,Face Login,Auto-matched score: 0.64 | LAB3-PC1 (169.254.145.74),
+2026-11-24 12:17:59,Network/Time Shield Alert,New Network/Device: LAB3-PC1 (169.254.145.74) (Expected: DESKTOP-LUTEI6M (10.216.6.38)),
+2026-11-24 12:19:22,Transaction,"Deposit INR 2,000,000,000.00 (Salary)",
+2026-11-24 12:20:29,Panic PIN Updated,Ghost mode PIN configured,
+2026-11-24 12:20:49,Trusted Network Updated,LAB3-PC1 (169.254.145.74),
+2026-11-24 12:20:52,Trusted Network Updated,LAB3-PC1 (169.254.145.74),
+2026-11-24 12:20:53,Trusted Network Updated,LAB3-PC1 (169.254.145.74),
+2026-11-24 12:20:54,Trusted Network Updated,LAB3-PC1 (169.254.145.74),
+2026-11-24 12:20:55,Trusted Network Updated,LAB3-PC1 (169.254.145.74),
+2026-11-24 12:20:58,Trusted Network Updated,LAB3-PC1 (169.254.145.74),
+2026-11-24 12:30:26,Face Login,Auto-matched score: 0.54 | LAB3-PC1 (169.254.145.74),
+2026-11-24 12:36:07,Money Transfer,Sent INR 250.00 to subhasree das,
+2026-11-24 12:36:23,Money Transfer,Sent INR 1.00 to subhasree das,
+2026-11-24 14:49:12,Face Login,Verified score: 0.60 | DESKTOP-LUTEI6M (10.216.6.38),
+2026-11-24 14:49:12,Network/Time Shield Alert,New Network/Device: DESKTOP-LUTEI6M (10.216.6.38) (Expected: LAB3-PC1 (169.254.145.74)),
+2026-11-24 14:50:33,Piggy Bank Redeemed,Transferred INR 149.00 to main balance,
+2026-11-25 13:15:48,Face Login,Verified score: 0.44 | DESKTOP-QUG7MB8 (192.168.233.1),
+2026-11-25 13:15:49,Network/Time Shield Alert,New Network/Device: DESKTOP-QUG7MB8 (192.168.233.1) (Expected: LAB3-PC1 (169.254.145.74)),
+2026-11-25 13:20:26,Face Login,Auto-matched score: 0.65 | DESKTOP-QUG7MB8 (192.168.233.1),
+2026-11-25 13:20:26,Network/Time Shield Alert,New Network/Device: DESKTOP-QUG7MB8 (192.168.233.1) (Expected: LAB3-PC1 (169.254.145.74)),
+2026-11-25 13:40:35,Face Login,Verified score: 0.47 | DESKTOP-QUG7MB8 (192.168.233.1),
+2026-11-25 13:40:36,Network/Time Shield Alert,New Network/Device: DESKTOP-QUG7MB8 (192.168.233.1) (Expected: LAB3-PC1 (169.254.145.74)),
+2026-11-26 09:16:59,PIN Login,Logged in via PIN | DESKTOP-QUG7MB8 (192.168.233.1),
+2026-11-26 09:16:59,Network/Time Shield Alert,New Network/Device: DESKTOP-QUG7MB8 (192.168.233.1) (Expected: LAB3-PC1 (169.254.145.74)),
+2026-11-26 15:04:36,Face Login,Verified score: 0.53 | DESKTOP-LUTEI6M (10.216.6.38),f14a26b7801b16f5
+2026-11-26 15:04:37,Network/Time Shield Alert,New Network/Device: DESKTOP-LUTEI6M (10.216.6.38) (Expected: LAB3-PC1 (169.254.145.74)),b8190c12e2eabf69
+2026-11-27 01:58:20,Face Login,Verified score: 0.66 | DESKTOP-LUTEI6M (10.216.6.38),3155f3b01095a006
+2026-11-27 01:58:20,Network/Time Shield Alert,New Network/Device: DESKTOP-LUTEI6M (10.216.6.38) (Expected: LAB3-PC1 (169.254.145.74)) | Odd-Hour Access at 01:58,49e31ad6b26c996c
+2026-11-27 02:02:48,Face Login,Verified score: 0.48 | DESKTOP-LUTEI6M (10.216.6.38),e0f6b89e430db48f
+2026-11-27 02:02:48,Network/Time Shield Alert,New Network/Device: DESKTOP-LUTEI6M (10.216.6.38) (Expected: LAB3-PC1 (169.254.145.74)) | Odd-Hour Access at 02:02,f3df2ee80c4d4bda
+2026-11-27 09:49:55,PIN Login,Logged in via PIN | LAB7-PC6 (169.254.22.218),50c171acfda37bf9
+2026-11-27 09:49:57,PIN Login,Logged in via PIN | LAB7-PC6 (169.254.22.218),58570d519921062c
+xpected: LAB3-PC1 (169.254.145.74)),0f9c72ec818d1c97,,
+2026-11-27 09:49:59,Network/Time Shield Alert,New Network/Device: LAB7-PC6 (169.254.22.218) (Expected: LAB3-PC1 (169.254.145.74)),9566b8f65f78fb66
+2026-11-27 09:58:02,Failed PIN Attempt,Wrong PIN entered (Attempt 1/3) | LAB7-PC6 (169.254.22.218),90ea190c7b1712d3
+2026-11-27 09:59:02,PIN Login,Logged in via PIN | LAB7-PC6 (169.254.22.218),870865e2a46a2b54
+2026-11-27 09:59:02,Network/Time Shield Alert,New Network/Device: LAB7-PC6 (169.254.22.218) (Expected: LAB3-PC1 (169.254.145.74)),04bcb56942deec79
+2026-11-27 09:59:11,Transaction,"Withdraw INR 1,250.00 (Bills)",163afd3b462bc50d
+2026-11-27 11:45:13,Face Login,Auto-matched score: 0.60 | LAB3-PC1 (169.254.145.74),a4fd5ebae159f4e3
+2026-11-27 11:46:14,Face Login,Verified score: 0.60 | LAB3-PC1 (169.254.145.74),3d24c3608d9eae54
+2026-11-27 11:49:59,Face Login,Auto-matched score: 0.64 | LAB3-PC1 (169.254.145.74),3ff77dd9dcc1aef7
+2026-11-27 11:50:13,Card Status Changed,Frozen,2ba38af0c5e226e5
+2026-11-27 11:50:15,Card Status Changed,Unfrozen,ec845e3a162eecc4
+2026-11-27 11:50:16,Card Status Changed,Frozen,b8d60fb2a26a9f0a
+2026-11-27 11:50:17,Card Status Changed,Unfrozen,e4937063b9bfe794
+2026-11-27 13:37:45,Face Login,Verified score: 0.45 | LAB3-PC1 (169.254.145.74),2b07fe24787bb208
+2026-11-27 13:41:11,Face Login,Verified score: 0.62 | LAB3-PC1 (169.254.145.74),b9838065377ed02d
+2026-11-27 13:46:11,Face Login,Verified score: 0.59 | LAB3-PC1 (169.254.145.74),1aab3410f7c55c99
+2026-11-27 13:46:37,Face Login,Auto-matched score: 0.60 | LAB3-PC1 (169.254.145.74),7c62d2c7248f8d1a
+2026-11-27 21:11:45,Face Sample Added,Updated face for new webcam/lighting,fcfdfbbca1565dd9
+2026-11-30 09:21:04,PIN Login,Logged in via PIN | LAB3-PC1 (169.254.145.74),922ac8f2f4ddb6de
+2026-11-30 09:21:48,Card Status Changed,Frozen,7d385e3fbfb6f8df
+2026-11-30 09:21:49,Piggy Bank Redeemed,Transferred INR 50.00 to main balance,d1e6153e1c0cdb8f
+2026-11-30 09:21:51,Card Status Changed,Unfrozen,7a4ab4d701223f38
+2026-11-30 09:28:02,PIN Login,Logged in via PIN | LAB3-PC1 (169.254.145.74),37ede73ca34503db
+2026-11-30 10:17:58,PIN Login,Logged in via PIN | pc-1 (192.168.10.4),7cd25b05c6aedfe4
+2026-11-30 10:17:58,Network/Time Shield Alert,New Network/Device: pc-1 (192.168.10.4) (Expected: LAB3-PC1 (169.254.145.74)),746fc8b205cf3fb1
+2026-11-30 10:20:50,PIN Login,Logged in via PIN | pc-1 (192.168.10.4),0d917fe212d2dbd3
+2026-11-30 10:20:50,Network/Time Shield Alert,New Network/Device: pc-1 (192.168.10.4) (Expected: LAB3-PC1 (169.254.145.74)),2f3135017a2b479f
+2026-11-30 10:24:19,PIN Login,Logged in via PIN | pc-1 (192.168.10.4),653c9db9f407d1ca
+2026-11-30 10:24:19,Network/Time Shield Alert,New Network/Device: pc-1 (192.168.10.4) (Expected: LAB3-PC1 (169.254.145.74)),f4275d263adc622d
+2026-11-30 14:01:02,PIN Login,Logged in via PIN | LAB3-PC17 (169.254.161.103),322521950aea5bf5
+2026-11-30 14:01:11,Network/Time Shield Alert,New Network/Device: LAB3-PC17 (169.254.161.103) (Expected: LAB3-PC1 (169.254.145.74)),59df6f1beffc7d0b
+2026-11-30 14:03:20,PANIC GHOST MODE TRIGGERED,Decoy account opened! | LAB3-PC17 (169.254.161.103),81006df35aa7a5e1
+2026-11-30 14:03:37,Emergency Panic Lock,Card frozen + immediate session termination,2ebc1828fba0a53b
+2026-11-30 15:07:35,PIN Login,Logged in via PIN | LAB3-PC17 (169.254.255.133),13c2df7585dc753e
+2026-11-30 15:07:35,Network/Time Shield Alert,New Network/Device: LAB3-PC17 (169.254.255.133) (Expected: LAB3-PC1 (169.254.145.74)),b0b6cbf72d511fd6
+2026-11-30 15:08:10,Card Status Changed,Unfrozen,aa5dedca5d4b52a1
+2026-11-30 15:08:40,CRITICAL AI Fraud Block,"Blocked Withdraw INR 2,000,000.00 | Risk 95/100",523b661e4f0909ba
+2026-11-30 15:08:53,Card Status Changed,Unfrozen,c080b0df79e61936
+2026-11-30 15:09:00,Transaction,"Withdraw INR 2,000.00 (Salary)",24d67387f2bf93bb
+2026-11-30 15:09:12,CRITICAL AI Fraud Block,"Blocked Withdraw INR 200,000.00 | Risk 95/100",7a6ea20a4df08bad
+2026-11-30 15:09:18,Card Status Changed,Unfrozen,0eaaca33045b8c25
+2026-11-30 15:09:27,AI Anomaly OTP Gate,"Risk 60/100 on Withdraw INR 20,000.00",39233710ba88c72e
+2026-11-30 15:09:36,AI Anomaly OTP Gate,"Risk 60/100 on Withdraw INR 20,000.00",3d58f4299519f2fd
+2026-11-30 15:09:38,AI Anomaly OTP Gate,"Risk 60/100 on Withdraw INR 20,000.00",e41892c1ee8443a9
+2026-11-30 15:09:48,AI Anomaly OTP Gate,"Risk 60/100 on Withdraw INR 20,000.00",1b0587bca1d972e7
+2026-11-30 15:09:50,AI Anomaly OTP Gate,"Risk 60/100 on Withdraw INR 20,000.00",14584e34c48d0f82
+2026-11-30 15:09:57,AI Anomaly OTP Gate,"Risk 60/100 on Withdraw INR 20,000.00",e8926639704ea59c
+2026-11-30 15:10:27,AI Anomaly OTP Gate,"Risk 60/100 on Withdraw INR 20,000.00",2aebc1e85c0a5845
+2026-11-30 15:10:45,Transaction,"Withdraw INR 2,000.00 (Salary)",a494b524305c094b
+2026-11-30 15:10:47,Transaction,"Withdraw INR 2,000.00 (Salary)",9640c0034eaab5bc
+2026-11-30 15:10:56,AI Anomaly OTP Gate,"Risk 65/100 on Withdraw INR 2,000.00",2fd55c084a34e656
+2026-11-30 15:10:56,AI Anomaly OTP Gate,"Risk 65/100 on Withdraw INR 2,000.00",30beebc2db420ff2
+2026-11-30 15:10:57,AI Anomaly OTP Gate,"Risk 65/100 on Withdraw INR 2,000.00",7abe68428e0c8694
+2026-11-30 15:10:57,AI Anomaly OTP Gate,"Risk 65/100 on Withdraw INR 2,000.00",a48dda66953af87e
+2026-11-30 15:10:57,AI Anomaly OTP Gate,"Risk 65/100 on Withdraw INR 2,000.00",23cdd9cae245c6d8
+2026-11-30 15:10:57,AI Anomaly OTP Gate,"Risk 65/100 on Withdraw INR 2,000.00",26429902c6ac6ad3
+2026-11-30 15:11:05,AI Anomaly OTP Gate,"Risk 65/100 on Withdraw INR 2,000.00",4bb0c91aded58618
+2026-11-30 15:11:05,AI Anomaly OTP Gate,"Risk 65/100 on Withdraw INR 2,000.00",75bdee7ede6fb298
+2026-11-30 15:11:06,AI Anomaly OTP Gate,"Risk 65/100 on Withdraw INR 2,000.00",e5b03058169e5dac
+2026-11-30 15:11:06,AI Anomaly OTP Gate,"Risk 65/100 on Withdraw INR 2,000.00",f9c7b3ffe252e658
+2026-11-30 15:11:06,AI Anomaly OTP Gate,"Risk 65/100 on Withdraw INR 2,000.00",f2850eaee561cfe0
+2026-11-30 15:11:06,AI Anomaly OTP Gate,"Risk 65/100 on Withdraw INR 2,000.00",07f6c960abb2e55a
+2026-11-30 15:11:06,AI Anomaly OTP Gate,"Risk 65/100 on Withdraw INR 2,000.00",64e1cbc6cbbc29bd
+2026-11-30 15:11:18,AI Anomaly OTP Gate,"Risk 65/100 on Withdraw INR 2,000.00",a7b6b2386f8a089f
+2026-11-30 15:11:40,AI Anomaly OTP Gate,"Risk 65/100 on Withdraw INR 2,000.00",90d9cadcecae8ad3
+2026-11-30 15:11:43,Transaction,Withdraw INR 299.00 (Bills),2712f114b25258ba
+2026-11-30 15:11:44,Transaction,"Withdraw INR 1,250.00 (Bills)",9f11fc7fe62079d7
+2026-11-30 15:11:45,Transaction,Withdraw INR 799.00 (Bills),a1c25700562d18f1
+2026-11-30 15:11:46,Transaction,Withdraw INR 299.00 (Bills),1008c5b45b9a654c
+2026-11-30 15:11:47,Transaction,Withdraw INR 299.00 (Bills),b530f865a86791ba
+2026-11-30 15:11:47,Transaction,Withdraw INR 299.00 (Bills),86fb5a41fc4e7900
+2026-11-30 15:11:48,Transaction,Withdraw INR 299.00 (Bills),3537a294683112cb
+2026-11-30 15:11:48,Transaction,Withdraw INR 299.00 (Bills),1197b386f8c6aab9
+2026-11-30 15:11:48,Transaction,Withdraw INR 299.00 (Bills),bee60bcc4d7a90e0
+2026-11-30 15:11:48,Transaction,Withdraw INR 299.00 (Bills),8c9631e626057c11
+2026-11-30 15:11:49,Transaction,Withdraw INR 299.00 (Bills),5921def2dd218a68
+2026-11-30 15:11:49,Transaction,Withdraw INR 299.00 (Bills),8a9f039764ed6072
+2026-11-30 15:11:49,Transaction,Withdraw INR 299.00 (Bills),6093f91b0eb50f86
+2026-11-30 15:11:49,Transaction,Withdraw INR 299.00 (Bills),323b5d26450e8703
+2026-11-30 15:11:49,Transaction,Withdraw INR 299.00 (Bills),882f57c32dc6bfc0
+2026-11-30 15:11:50,Transaction,Withdraw INR 299.00 (Bills),3374fb6ea973d472
+2026-11-30 15:11:50,Transaction,Withdraw INR 299.00 (Bills),51e77a22891f7b0b
+2026-11-30 15:11:50,Transaction,Withdraw INR 299.00 (Bills),77e7ce321c71dca9
+2026-11-30 15:11:51,Transaction,"Withdraw INR 1,250.00 (Bills)",6aa1a8fafa8a4216
+2026-11-30 15:11:51,Transaction,"Withdraw INR 1,250.00 (Bills)",5902f59973d9a22a
+2026-11-30 15:11:52,Transaction,"Withdraw INR 1,250.00 (Bills)",663e96068a3d2ac3
+2026-11-30 15:11:52,Transaction,"Withdraw INR 1,250.00 (Bills)",d9456da894f600cb
+2026-11-30 15:11:52,Transaction,"Withdraw INR 1,250.00 (Bills)",95eed0600fae2610
+2026-11-30 15:11:52,Transaction,"Withdraw INR 1,250.00 (Bills)",eb018b2951c214ce
+2026-11-30 15:11:53,Transaction,"Withdraw INR 1,250.00 (Bills)",f3c32fb448c7790f
+2026-11-30 15:11:53,Transaction,"Withdraw INR 1,250.00 (Bills)",e8165cfd7e069b95
+2026-11-30 15:11:53,Transaction,"Withdraw INR 1,250.00 (Bills)",9edf98c5e81d9262
+2026-11-30 15:11:53,Transaction,"Withdraw INR 1,250.00 (Bills)",bbcf315650bafef6
+2026-11-30 15:11:54,Transaction,"Withdraw INR 1,250.00 (Bills)",d65b1f0ee25d59ad
+2026-11-30 15:11:54,Transaction,"Withdraw INR 1,250.00 (Bills)",4a72b5dbc8a79545
+2026-11-30 15:11:54,Transaction,"Withdraw INR 1,250.00 (Bills)",455e0c3b91832da3
+2026-11-30 15:11:54,Transaction,"Withdraw INR 1,250.00 (Bills)",f32f85ad0f8832d2
+2026-11-30 15:12:04,Transaction,"Withdraw INR 1,250.00 (Bills)",c6fc5387d7a23101
+2026-11-30 15:12:04,Transaction,"Withdraw INR 1,250.00 (Bills)",dad4fcdc3e98bf58
+2026-11-30 15:12:04,Transaction,"Withdraw INR 1,250.00 (Bills)",8af6c893b27e06e2
+2026-11-30 15:12:04,Transaction,"Withdraw INR 1,250.00 (Bills)",77ebb816bae38590
+2026-11-30 15:12:04,Transaction,"Withdraw INR 1,250.00 (Bills)",89e659cb4159edab
+2026-11-30 15:12:05,Transaction,"Withdraw INR 1,250.00 (Bills)",b80b05169ee7ea74
+2026-11-30 15:12:05,Transaction,"Withdraw INR 1,250.00 (Bills)",58592ddc271eb290
+2026-11-30 15:12:05,Transaction,"Withdraw INR 1,250.00 (Bills)",611b36294f0e87ac
+2026-11-30 15:12:05,Transaction,"Withdraw INR 1,250.00 (Bills)",4fbe0dcc7b8998a2
+2026-11-30 15:12:06,Transaction,"Withdraw INR 1,250.00 (Bills)",2e710935c6b45b0d
+2026-11-30 15:12:06,Transaction,"Withdraw INR 1,250.00 (Bills)",207c17e9000dc6b0
+2026-11-30 15:12:06,Transaction,"Withdraw INR 1,250.00 (Bills)",563140c49c8e07f8
+2026-11-30 15:12:06,Transaction,"Withdraw INR 1,250.00 (Bills)",7b1cef59d18ea4fd
+2026-11-30 15:12:06,Transaction,"Withdraw INR 1,250.00 (Bills)",45eca347681162e8
+2026-11-30 15:12:07,Transaction,"Withdraw INR 1,250.00 (Bills)",7844ef8fc2277388
+2026-11-30 15:12:07,Transaction,"Withdraw INR 1,250.00 (Bills)",4eb4417741a9b7bf
+2026-11-30 15:12:09,Transaction,"Withdraw INR 1,250.00 (Bills)",818ae034dbdffca9
+2026-11-30 15:12:09,Transaction,"Withdraw INR 1,250.00 (Bills)",ad294bc4b9d296ec
+2026-11-30 15:12:44,PIN Login,Logged in via PIN | LAB3-PC17 (169.254.255.133),43fb6f472678a675
+2026-11-30 15:12:44,Network/Time Shield Alert,New Network/Device: LAB3-PC17 (169.254.255.133) (Expected: LAB3-PC1 (169.254.145.74)),a36529c06669062c
+2026-11-30 15:13:36,Transaction,"Deposit INR 5,000.00 (Salary)",b634717195acc414
+2026-11-30 15:13:40,Transaction,"Deposit INR 5,000.00 (Salary)",6643b92a079c3d16
+2026-11-30 15:13:44,Transaction,"Deposit INR 5,000.00 (Salary)",7b63091628724e0e
+2026-11-30 15:13:50,Transaction,"Deposit INR 5,000.00 (Salary)",6b901e337c289394
+2026-11-30 15:13:53,Transaction,"Deposit INR 5,000.00 (Salary)",165b205b12c58ea0
+2026-11-30 15:13:57,Transaction,"Deposit INR 5,000.00 (Salary)",41a1d66c68c7c22e
+2026-11-30 15:14:00,Transaction,"Deposit INR 5,000.00 (Salary)",2437cda8e5de6cd6
+2026-11-30 15:14:00,Transaction,"Deposit INR 5,000.00 (Salary)",a5a0929d68e00bdb
+2026-11-30 15:14:07,Transaction,"Deposit INR 5,000.00 (Salary)",fbbdc8979ac7e900
+2026-11-30 15:14:08,Transaction,"Deposit INR 5,000.00 (Salary)",60de9e583c3f3898
+2026-11-30 15:14:08,Transaction,"Deposit INR 5,000.00 (Salary)",afd0dfc53b50c728
+2026-11-30 15:14:08,Transaction,"Deposit INR 5,000.00 (Salary)",0f08baf52504ac3f
+2026-11-30 15:14:09,Transaction,"Deposit INR 5,000.00 (Salary)",a5b872e2d1f836bb
+2026-11-30 15:14:09,Transaction,"Deposit INR 5,000.00 (Salary)",f69081cd1c0b34dc
+2026-11-30 15:14:09,Transaction,"Deposit INR 5,000.00 (Salary)",5916878eb002e48c
+2026-11-30 15:14:10,Transaction,"Deposit INR 5,000.00 (Salary)",3dc9ca35535a2708
+2026-11-30 15:14:10,Transaction,"Deposit INR 5,000.00 (Salary)",f67ac3c2853680ad
+2026-11-30 15:14:10,Transaction,"Deposit INR 5,000.00 (Salary)",d799db1dfa2ed2ee
+2026-11-30 15:14:11,Transaction,"Deposit INR 5,000.00 (Salary)",ed31f26419c3767b
+2026-11-30 15:14:11,Transaction,"Deposit INR 5,000.00 (Salary)",508a659f17f832bd
+2026-11-30 15:14:11,Transaction,"Deposit INR 5,000.00 (Salary)",ea5b29726bc61019
+2026-11-30 15:14:15,CRITICAL AI Fraud Block,"Blocked Withdraw INR 5,000.00 | Risk 100/100",acccd882958a3162
+2026-11-30 15:14:20,Card Status Changed,Unfrozen,551a9845c8309d87
+2026-11-30 15:14:22,CRITICAL AI Fraud Block,"Blocked Withdraw INR 5,000.00 | Risk 100/100",323bd717a4e09f9e
+2026-11-30 15:14:23,Card Status Changed,Unfrozen,b82e9fbb76049c2a
+2026-11-30 15:14:25,CRITICAL AI Fraud Block,"Blocked Withdraw INR 5,000.00 | Risk 100/100",9ed7cf1e1ca418f0
+2026-11-30 15:14:27,Card Status Changed,Unfrozen,4bb47abdd42616c0

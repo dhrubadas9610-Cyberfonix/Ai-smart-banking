@@ -1,0 +1,23 @@
+Time,Event,Details,Hash
+2026-11-24 00:49:46,Face Login,Match score: 0.49,
+2026-11-24 01:13:02,Face Login,Match score: 0.46,
+2026-11-24 01:14:56,Transaction,Withdraw INR 299.00 (Bills),
+2026-11-24 01:19:57,Face Login,Match score: 0.46,
+2026-11-25 12:35:43,Face Login,Auto-matched score: 0.66 | DESKTOP-QUG7MB8 (192.168.233.1),
+2026-11-26 09:16:16,PIN Login,Logged in via PIN | DESKTOP-QUG7MB8 (192.168.233.1),
+2026-11-26 09:16:42,PIN Login,Logged in via PIN | DESKTOP-QUG7MB8 (192.168.233.1),
+2026-11-26 15:04:09,Face Login,Verified score: 0.59 | DESKTOP-LUTEI6M (10.216.6.38),9e70d447e00fae49
+2026-11-26 15:04:10,Network/Time Shield Alert,New Network/Device: DESKTOP-LUTEI6M (10.216.6.38) (Expected: DESKTOP-QUG7MB8 (192.168.233.1)),ce01bba3ecb97222
+2026-11-27 01:57:40,Face Login,Verified score: 0.60 | DESKTOP-LUTEI6M (10.216.6.38),75a5cf0da570a14f
+2026-11-27 01:57:41,Network/Time Shield Alert,New Network/Device: DESKTOP-LUTEI6M (10.216.6.38) (Expected: DESKTOP-QUG7MB8 (192.168.233.1)) | Odd-Hour Access at 01:57,c8069498662103da
+2026-11-27 13:35:21,Face Login,Auto-matched score: 0.70 | LAB3-PC1 (169.254.145.74),bd78505d7d084d77
+2026-11-27 13:35:21,Network/Time Shield Alert,New Network/Device: LAB3-PC1 (169.254.145.74) (Expected: DESKTOP-QUG7MB8 (192.168.233.1)),977f1ccb3cadfff9
+2026-11-27 21:20:25,Face Login,Auto-matched score: 0.62 | DESKTOP-LUTEI6M (10.216.6.38),f0eae98812ddae67
+2026-11-27 21:20:25,Network/Time Shield Alert,New Network/Device: DESKTOP-LUTEI6M (10.216.6.38) (Expected: DESKTOP-QUG7MB8 (192.168.233.1)),d2e22e99af76cd3b
+2026-11-27 21:53:57,Session Auto-Locked,Inactive for >15 minutes,e6509910fd40f93a
+2026-11-29 14:00:21,Face Login,Auto-matched score: 0.54 | DESKTOP-LUTEI6M (10.216.6.38),554c891292a7a234
+2026-11-29 14:00:31,Network/Time Shield Alert,New Network/Device: DESKTOP-LUTEI6M (10.216.6.38) (Expected: DESKTOP-QUG7MB8 (192.168.233.1)),398b26ffe9e45ad8
+2026-11-29 14:06:54,Face Login,Auto-matched score: 0.50 | DESKTOP-LUTEI6M (10.216.6.38),b54ed825dc0df38f
+2026-11-29 14:07:00,Network/Time Shield Alert,New Network/Device: DESKTOP-LUTEI6M (10.216.6.38) (Expected: DESKTOP-QUG7MB8 (192.168.233.1)),46c41a1a7308e846
+2026-11-29 14:11:56,Face Login,Auto-matched score: 0.46 | DESKTOP-LUTEI6M (10.216.6.38),5c4a367ebc337293
+2026-11-29 14:11:56,Network/Time Shield Alert,New Network/Device: DESKTOP-LUTEI6M (10.216.6.38) (Expected: DESKTOP-QUG7MB8 (192.168.233.1)),08902d42da64ce59

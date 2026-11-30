@@ -1,0 +1,4 @@
+Time,Type,Category,Amount,Status
+2026-11-24 00:26,Deposit,Initial Deposit,50000.0,Safe
+2026-11-24 01:14,Withdraw,Bills,299.0,Safe
+2026-11-24 01:14,Withdraw,Piggy Bank Auto-Save,1.0,Safe

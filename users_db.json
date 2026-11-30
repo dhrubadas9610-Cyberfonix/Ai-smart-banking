@@ -1,0 +1,100 @@
+{
+  "Dhruv": {
+    "pin": "2010",
+    "face_path": "D:\\AI BANKING PROJECT\\faces\\Dhruv.jpg",
+    "account_no": "AIBK-2A37DE",
+    "frozen": false,
+    "trusted_net": "LAB3-PC1 (169.254.145.74)",
+    "piggy_bank": 1566.0,
+    "extra_faces": [
+      "D:\\AI BANKING PROJECT\\faces\\Dhruv_2.jpg",
+      "D:\\AI BANKING PROJECT\\faces\\Dhruv_3.jpg",
+      "D:\\AI BANKING PROJECT\\faces\\Dhruv_4.jpg"
+    ],
+    "panic_pin": "0000"
+  },
+  "subhasree das": {
+    "pin": "1111",
+    "face_path": "D:\\AI BANKING PROJECT\\faces\\subhasree das.jpg",
+    "account_no": "AIBK-AE992E",
+    "frozen": false,
+    "trusted_net": "LAB3-PC1 (169.254.145.74)"
+  },
+  "sanatan": {
+    "pin": "5881",
+    "face_path": "D:\\AI BANKING PROJECT\\faces\\sanatan.jpg",
+    "account_no": "AIBK-EABC04",
+    "frozen": false,
+    "trusted_net": "pc-1 (192.168.10.4)"
+  },
+  "sudip": {
+    "pin": "0000",
+    "face_path": "D:\\AI BANKING PROJECT\\faces\\sudip.jpg",
+    "account_no": "AIBK-550BBF",
+    "frozen": false,
+    "trusted_net": "pc-1 (192.168.10.4)"
+  },
+  "tillu singh": {
+    "pin": "1234",
+    "face_path": "D:\\AI BANKING PROJECT\\faces\\tillu singh.jpg",
+    "account_no": "AIBK-FA05CE",
+    "frozen": false,
+    "trusted_net": "pc-1 (192.168.10.4)"
+  },
+  "Dhruba": {
+    "pin": "2010",
+    "face_path": "D:\\AI BANKING PROJECT\\faces\\Dhruba.jpg",
+    "account_no": "AIBK-2A4F44",
+    "frozen": false,
+    "piggy_bank": 1.0,
+    "trusted_net": "DESKTOP-QUG7MB8 (192.168.233.1)"
+  },
+  "ayush": {
+    "pin": "2003",
+    "panic_pin": "0000",
+    "face_path": "D:\\AI BANKING PROJECT\\faces\\ayush.jpg",
+    "account_no": "AIBK-66049C",
+    "frozen": false,
+    "budget": 30000.0,
+    "piggy_bank": 152.0,
+    "trusted_net": "pc-1 (192.168.10.4)",
+    "extra_faces": [
+      "D:\\AI BANKING PROJECT\\faces\\ayush_5.jpg",
+      "D:\\AI BANKING PROJECT\\faces\\ayush_5.jpg",
+      "D:\\AI BANKING PROJECT\\faces\\ayush_5.jpg"
+    ]
+  },
+  "yeo yeo": {
+    "pin": "1234",
+    "panic_pin": "0000",
+    "face_path": "D:\\AI BANKING PROJECT\\faces\\yeo yeo.jpg",
+    "extra_faces": [],
+    "account_no": "AIBK-E9C066",
+    "frozen": false,
+    "budget": 30000.0,
+    "piggy_bank": 198.0,
+    "trusted_net": "DESKTOP-QUG7MB8 (192.168.233.1)"
+  },
+  "XYZ": {
+    "pin": "1234",
+    "panic_pin": "0000",
+    "face_path": "G:\\AI BANKING PROJECT\\faces\\XYZ.jpg",
+    "extra_faces": [],
+    "account_no": "AIBK-E65075",
+    "frozen": false,
+    "budget": 30000.0,
+    "piggy_bank": 0.0,
+    "trusted_net": "DESKTOP-OBCVHSI (172.19.10.42)"
+  },
+  "TYURE": {
+    "pin": "1234",
+    "panic_pin": "0000",
+    "face_path": "G:\\AI BANKING PROJECT\\faces\\TYURE.jpg",
+    "extra_faces": [],
+    "account_no": "AIBK-BD5915",
+    "frozen": false,
+    "budget": 30000.0,
+    "piggy_bank": 0.0,
+    "trusted_net": "DESKTOP-OBCVHSI (172.19.10.42)"
+  }
+}
